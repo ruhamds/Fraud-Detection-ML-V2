@@ -1,0 +1,27 @@
+# Virtual environments
+.env/
+.venv/
+venv/
+
+# Datasets
+data/raw/
+data/processed/
+data/intermediate/
+
+# Trained models
+artifacts/models/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
